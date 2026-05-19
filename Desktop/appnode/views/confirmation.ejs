@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Order Confirmation - <%= storeName %></title>
+  <link rel="stylesheet" href="/style.css">
+  <style>.confirm{ max-width:720px; margin:2.5rem auto; }</style>
+</head>
+<body>
+  <nav>
+    <h1><%= storeName %></h1>
+    <a href="/">Home</a>
+  </nav>
+  <main>
+    <div class="confirm card">
+      <h2>Thank you — order received</h2>
+      <p>Your order <strong><%= order.id %></strong> has been placed.</p>
+      <p><strong>Product:</strong> <%= order.product.name %> × <%= order.quantity %></p>
+      <p><strong>Total:</strong> $<%= order.total %></p>
+      <p><strong>Customer:</strong> <%= order.customer.name %> — <%= order.customer.email %></p>
+      <p><a href="/">Continue shopping</a></p>
+    </div>
+  </main>
+</body>
+</html>

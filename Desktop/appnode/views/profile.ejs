@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Profile - 7elma</title>
+  <link rel="stylesheet" href="/style.css">
+  <style>main { max-width:720px; margin:3rem auto; }</style>
+</head>
+<body>
+  <nav>
+    <h1>7elma</h1>
+    <a href="/">Home</a>
+  </nav>
+  <main>
+    <h2>Your Profile</h2>
+    <div class="card">
+      <p><strong>Name:</strong> <%= user.displayName %></p>
+      <% if (user.emails && user.emails.length) { %>
+        <p><strong>Email:</strong> <%= user.emails[0].value %></p>
+      <% } %>
+      <p><a href="/logout">Logout</a></p>
+    </div>
+  </main>
+</body>
+</html>
