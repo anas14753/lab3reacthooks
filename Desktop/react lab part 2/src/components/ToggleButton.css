@@ -1,0 +1,48 @@
+.toggle-container {
+  margin: 20px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  max-width: 400px;
+}
+
+.toggle-btn {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.toggle-btn:hover {
+  background-color: #2980b9;
+}
+
+.content-area {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.content-area.visible {
+  background-color: #d4edda;
+  border: 1px solid #c3e6cb;
+}
+
+.content-area.hidden {
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+}
+
+.visible-text {
+  color: #155724;
+  margin: 0;
+}
+
+.hidden-text {
+  color: #721c24;
+  margin: 0;
+}
